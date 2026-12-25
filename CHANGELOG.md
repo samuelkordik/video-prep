@@ -4,5 +4,7 @@ Notable changes to this project, newest first. Versions follow [Semantic Version
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-24
+
 ### Added
 - **Version number.** Run `./vp --version` to see which version you have. This file lists what changed in each one.
