@@ -40,6 +40,7 @@ Put videos in `src/` (any format ffmpeg reads: `.mov`, `.mp4`, `.mkv`, ProRes, H
 ./vp stills talk --best 12                        # thumbnail candidates
 ./vp stills talk --at 1:23,14:05 --png --set title-card
 ./vp jobs
+./vp --version                                    # what changed: CHANGELOG.md
 ```
 
 Outputs land in `work/<job>/`:

@@ -2,10 +2,12 @@
 # Run the video-prep CLI in its container. Paths are relative to this repo:
 #   ./vp transcribe "src/My Video.mov" --speakers 2
 #   ./vp stills my-video --best 12
+#   ./vp --version
 # Set VP_NOTIFY=1 to send a homelab alert when a long command finishes.
 set -uo pipefail
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
+if [ "${1:-}" = --version ]; then echo "video-prep $(cat VERSION)"; exit 0; fi
 mkdir -p src work models
 [ -f .env ] && set -a && . ./.env && set +a
 export VP_UID="$(id -u)" VP_GID="$(id -g)"
